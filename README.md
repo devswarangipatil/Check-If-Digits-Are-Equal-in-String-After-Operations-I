@@ -7,6 +7,7 @@ Replace s with the sequence of newly calculated digits, maintaining the order in
 Return true if the final two digits in s are the same; otherwise, return false.
 
  class Solution:
+ 
     def hasSameDigits(self, s: str) -> bool:
         digits = [int(digit) for digit in s]  # converting to int array for easy manipulation
         while len(digits) > 2:
